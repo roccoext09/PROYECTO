@@ -119,7 +119,7 @@
          <label><input type="radio" name="p4" value="1995"> 1995</label><br><br>
       
          <p><strong>5.</strong> ¿Qué día se celebra su festividad?</p>
-         <label><input type="radio" name="p5" value="25 de agosto"> 25 de agosto</label><br>
+         <label><input type="radio" name="p5" value="28 de julio"> 28 de julio</label><br>
          <label><input type="radio" name="p5" value="12 de octubre"> 12 de octubre</label><br>
          <label><input type="radio" name="p5" value="15 de mayo"> 15 de mayo</label><br><br>
       
@@ -151,66 +151,65 @@
        // Pregunta 1
        let r1 = document.querySelector('input[name="p1"]:checked');
        if (r1) {
-         if (r1.value === "Peralta de la Sal") {
+         if (r1.value === "Mendaza") {
            puntaje++;
            salida += "<p class='correcta'>1. ✅ Correcta</p>";
          } else {
-           salida += "<p class='incorrecta'>1. ❌ Incorrecta. Correcta: Peralta de la Sal</p>";
+           salida += "<p class='incorrecta'>1. ❌ Incorrecta. Correcta: mendaza</p>";
          }
        } else {
-         salida += "<p class='incorrecta'>1. ❌ No respondida. Correcta: Peralta de la Sal</p>";
+         salida += "<p class='incorrecta'>1. ❌ No respondida. Correcta: mendaza</p>";
        }
       
        // Pregunta 2
        let r2 = document.querySelector('input[name="p2"]:checked');
        if (r2) {
-         if (r2.value === "1556") {
+         if (r2.value === "1907") {
            puntaje++;
            salida += "<p class='correcta'>2. ✅ Correcta</p>";
          } else {
-           salida += "<p class='incorrecta'>2. ❌ Incorrecta. Correcta: 1556</p>";
+           salida += "<p class='incorrecta'>2. ❌ Incorrecta. Correcta: 1907</p>";
          }
        } else {
-         salida += "<p class='incorrecta'>2. ❌ No respondida. Correcta: 1556</p>";
+         salida += "<p class='incorrecta'>2. ❌ No respondida. Correcta: 1907</p>";
        }
       
        // Pregunta 3
        let r3 = document.querySelector('input[name="p3"]:checked');
        if (r3) {
-         if (r3.value === "Roma") {
+         if (r3.value === "Gabasa") {
            puntaje++;
            salida += "<p class='correcta'>3. ✅ Correcta</p>";
          } else {
-           salida += "<p class='incorrecta'>3. ❌ Incorrecta. Correcta: Roma</p>";
+           salida += "<p class='incorrecta'>3. ❌ Incorrecta. Correcta: Gabasa</p>";
          }
        } else {
-         salida += "<p class='incorrecta'>3. ❌ No respondida. Correcta: Roma</p>";
+         salida += "<p class='incorrecta'>3. ❌ No respondida. Correcta: Gabasa</p>";
        }
-      
        // Pregunta 4
        let r4 = document.querySelector('input[name="p4"]:checked');
        if (r4) {
-         if (r4.value === "Piedad y letras") {
+         if (r4.value === "1995") {
            puntaje++;
            salida += "<p class='correcta'>4. ✅ Correcta</p>";
          } else {
-           salida += "<p class='incorrecta'>4. ❌ Incorrecta. Correcta: Piedad y letras</p>";
+           salida += "<p class='incorrecta'>4. ❌ Incorrecta. Correcta:1995</p>";
          }
        } else {
-         salida += "<p class='incorrecta'>4. ❌ No respondida. Correcta: Piedad y letras</p>";
+         salida += "<p class='incorrecta'>4. ❌ No respondida. Correcta:1995</p>";
        }
       
        // Pregunta 5
        let r5 = document.querySelector('input[name="p5"]:checked');
        if (r5) {
-         if (r5.value === "25 de agosto") {
+         if (r5.value === "28 de julio") {
            puntaje++;
            salida += "<p class='correcta'>5. ✅ Correcta</p>";
          } else {
-           salida += "<p class='incorrecta'>5. ❌ Incorrecta. Correcta: 25 de agosto</p>";
+           salida += "<p class='incorrecta'>5. ❌ Incorrecta. Correcta: 28 de julio</p>";
          }
        } else {
-         salida += "<p class='incorrecta'>5. ❌ No respondida. Correcta: 25 de agosto</p>";
+         salida += "<p class='incorrecta'>5. ❌ No respondida. Correcta: 28 de julio</p>";
        }
       
        // --- Resultado final ---
@@ -218,7 +217,7 @@
        if (puntaje === 5)
          salida += "<p>🌟 ¡Excelente trabajo!</p>";
        else if (puntaje >= 3)
-         salida += "<p>👍 Muy bien, conoces bastante sobre Calasanz.</p>";
+         salida += "<p>👍 Muy bien, conoces bastante sobre el Beato Carlos David de Vergara.</p>";
        else
          salida += "<p>📘 Puedes repasar la página para aprender más.</p>";
       
